@@ -258,6 +258,7 @@ modules:
       - type: patch
         paths:
           - patches/opentoonz-ffmepg.patch
+          - patches/opentoonz-disable-update-check.patch
       - type: shell
         commands:
           - cd thirdparty/tiff-4.0.3 &&

@@ -1,0 +1,17 @@
+Disable the startup update check by default.
+
+Flatpak delivers updates, so OpenToonz should not check
+opentoonz.github.io for new versions on every launch.
+Users can still turn it on in Preferences.
+
+--- a/toonz/sources/toonzlib/preferences.cpp
++++ b/toonz/sources/toonzlib/preferences.cpp
+@@ -690,7 +690,7 @@
+   define(automaticSVNFolderRefreshEnabled, "automaticSVNFolderRefreshEnabled",
+          QMetaType::Bool, true);
+   define(latestVersionCheckEnabled, "latestVersionCheckEnabled",
+-         QMetaType::Bool, true);
++         QMetaType::Bool, false);
+ 
+   // Touch / Tablet Settings
+   define(winInkEnabled, "winInkEnabled", QMetaType::Bool, false);
